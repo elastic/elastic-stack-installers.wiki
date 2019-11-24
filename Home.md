@@ -1,1 +1,1 @@
-Welcome to the stack-elastic-installers wiki!
+Welcome to the Elastic Stack Installers wiki!
