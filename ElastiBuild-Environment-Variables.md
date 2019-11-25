@@ -1,1 +1,1 @@
-To provider greater security for code signing password, pass name of environment variable to  `build` command's `--cert-pass` option. This option will first try to interpret value as a file path and then will try it as a variable is file operation fails.
+To provide greater security for code signing password, `build` command's `--cert-pass` option accepts name of an environment variable as well as full path to the file containing the password. This option will first try to interpret value as a file path and then will try it as a variable is file operation fails.
