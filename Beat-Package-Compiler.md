@@ -1,4 +1,4 @@
-[Beat Package Compiler](Beat-Package-Compiler) is used by [ElastiBuild](ElastiBuild) to produce Windows Installer packages for [Elastic Beats](https://www.elastic.co/products/beats). Beats is the platform for single-purpose data shippers. They send data from hundreds or thousands of machines and systems to Logstash or Elasticsearch.
+Beat Package Compiler is used by [ElastiBuild](ElastiBuild) to produce Windows Installer packages for [Elastic Beats](https://www.elastic.co/products/beats). Beats is the platform for single-purpose data shippers. They send data from hundreds or thousands of machines and systems to Logstash or Elasticsearch.
 
 ### Supported Beats:
   - [Auditbeat](https://www.elastic.co/products/beats/auditbeat) - Audit the activities of users and processes on your system
