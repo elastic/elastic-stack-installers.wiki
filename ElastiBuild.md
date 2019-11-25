@@ -1,13 +1,12 @@
-# ElastiBuild - Windows Installer package compiler
+# ElastiBuild - Elastic Windows Installer Build Runner
 
-### Feature set
-- Discover branches, versions and aliases
-- Fetch any beat from above
-- Build any beat from downloaded archives in non-OSS variant
-- Configuration and misc files installed into ProgramData/Elastic/{version}/Beats/{beat}/
+## Feature set
+- Discover branches, versions and aliases form Elastic Artifacts API.
+- Download and unpack Beats .zip archives.
+- Build any beat from downloaded archives.
 
-### Get help:
-```
+## Get help:
+```shell
 C:\src\elastic-stack-installers (master)
 $ ./build
 ElastiBuild v1.0.0
@@ -29,7 +28,7 @@ Available Commands:
 
 Help is available for each command as well:
 
-```
+```shell
 C:\src\elastic-stack-installers (master)
 $ ./build discover
 ElastiBuild v1.0.0
@@ -58,16 +57,10 @@ Discover package names for all supported products in 8.0-SNAPSHOT:
   ./build discover --cid 8.0-SNAPSHOT all
 ```
 
-### Example: building x64 winlogbeat and filebeat from 8.0-SNAPSHOT:
-    .\build.bat build --cid 8.0-SNAPSHOT winlogbeat filebeat
+## Example
 
-### Requirements
-- .Net Core v3.0, SDK v3.0.100
-- Full Framework >= 4.5 ([WixSharp](https://github.com/oleg-shilo/wixsharp) dependency)
+Building x64 winlogbeat and filebeat from 8.0-SNAPSHOT:
 
-### Known issues
-- See [#4](https://github.com/elastic/elastic-stack-installers/issues/4)
-- Non-OSS only.
-
-### ToDo's:
-- See [#3](https://github.com/elastic/elastic-stack-installers/issues/3)
+```shell
+.\build.bat build --cid 8.0-SNAPSHOT winlogbeat filebeat
+```
