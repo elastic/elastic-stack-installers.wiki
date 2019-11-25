@@ -1,2 +1,2 @@
-[Package Compilers](Package-Compilers) are used by [ElastiBuild](ElastiBuild) to produce Windows Installer packages for [Elastic Beats](https://www.elastic.co/products/beats). This repository contains the following Package Compilers:
+Package Compilers are used by [ElastiBuild](ElastiBuild) to produce Windows Installer packages for [Elastic Beats](https://www.elastic.co/products/beats). This repository contains the following Package Compilers:
 - [Beat Package Compiler](Beat-Package-Compiler)
