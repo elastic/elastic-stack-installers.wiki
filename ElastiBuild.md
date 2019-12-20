@@ -7,7 +7,6 @@
 
 ## Get help:
 ```shell
-C:\src\elastic-stack-installers (master)
 $ ./build
 ElastiBuild v1.0.0
 Copyright (c) 2019, https://elastic.co
@@ -29,7 +28,6 @@ Available Commands:
 Help is available for each command as well:
 
 ```shell
-C:\src\elastic-stack-installers (master)
 $ ./build discover
 ElastiBuild v1.0.0
 Copyright (c) 2019, https://elastic.co
@@ -41,8 +39,8 @@ Global Flags:
 DISCOVER Flags:
 
   --cid               Container Id. One of: Branch, eg. 6.8, 7.x; Version, eg. 6.8.3-SNAPSHOT, 7.4.0; Alias, eg. 6.8, 7.x-SNAPSHOT;
-  --oss               (Default: false) Show OSS packages
   --bitness           (Default: x64) Show packages of specific bitness: x86, x64, both
+  --force             (Default: false) Skip sanity checking where appropriate.
   PRODUCT (pos. 0)    Required. [PRODUCT [PRODUCT [...]]]
 
 Usage Examples:

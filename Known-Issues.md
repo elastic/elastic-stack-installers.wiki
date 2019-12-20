@@ -2,6 +2,7 @@
 - See [#3](https://github.com/elastic/elastic-stack-installers/issues/3)
 
 ## Beat Package Compiler
-- Builds only x64 packages when ran as part of Unified Build. 
-- Current version supports building only non-oss packages.
+- None
 
+## Built MSI packages
+- Visual inconsitency between value and display state of the "Open Data Directory" checkbox. See [MSI Variables](MSI-Variables). 
