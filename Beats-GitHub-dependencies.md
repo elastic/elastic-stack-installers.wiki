@@ -6,5 +6,5 @@
 - `published_name`, `published_url` entries embedded by signtool during code signing.
 - `published_binaries` containes list of binaries to be code signed.
   
-See [config.yaml](https://github.com/elastic/elastic-stack-installers/blob/master/src/config/config.yaml) for more information.
+See [config.yaml](https://github.com/elastic/elastic-stack-installers/blob/main/src/config/config.yaml) for more information.
 
